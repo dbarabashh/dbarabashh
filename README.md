@@ -1,7 +1,7 @@
 I make two things right now:
 
-- [**Nod**](https://github.com/dbarabashh/nod) - meeting notes that stay on your device
-- [**bursar**](https://github.com/dbarabashh/bursar) - spending limits for AI agents
+- [**Nod**](https://github.com/dbarabashh/nod) - local-first meeting notes. On-device transcription, AES-256-GCM at rest, end-to-end encrypted sync, hybrid ML-KEM + X25519 key exchange for sharing
+- [**bursar**](https://github.com/dbarabashh/bursar) - local wallet daemon for AI agents. It signs x402 and Cashu payments only after a policy check, so the agent never sees the key
 
 I write longer posts on my [blog](https://dbarabashh.com) and shorter ones on [X](https://x.com/dbarabashh).
 
