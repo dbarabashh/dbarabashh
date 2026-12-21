@@ -1,7 +1,7 @@
 I make two things right now:
 
-- [**Nod**](https://github.com/dbarabashh/nod) - local-first meeting notes. On-device transcription, AES-256-GCM at rest, end-to-end encrypted sync, hybrid ML-KEM + X25519 key exchange for sharing
-- [**bursar**](https://github.com/dbarabashh/bursar) - local wallet daemon for AI agents. It signs x402 and Cashu payments only after a policy check, so the agent never sees the key
+- [**Nod**](https://github.com/dbarabashh/nod) - local-first meeting notes, end-to-end encrypted, with post-quantum sharing
+- [**bursar**](https://github.com/dbarabashh/bursar) - local wallet for AI agents that checks every x402 and Cashu payment before signing
 
 I write longer posts on my [blog](https://dbarabashh.com) and shorter ones on [X](https://x.com/dbarabashh).
 
