@@ -1,4 +1,6 @@
-I make two things right now:
+I make different projects here. I'm into finance, crypto and infosec.
+
+Right now:
 
 - [**Nod**](https://github.com/dbarabashh/nod) - local-first meeting notes, end-to-end encrypted, with post-quantum sharing
 - [**bursar**](https://github.com/dbarabashh/bursar) - local wallet for AI agents that checks every x402 and Cashu payment before signing
