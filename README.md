@@ -1,7 +1,6 @@
-I make two things right now.
+I make two things right now:
 
-**[Nod](https://github.com/dbarabashh/nod)** takes meeting notes on your own device. It transcribes locally, keeps no audio, and syncs end-to-end encrypted. [hellonod.app](https://hellonod.app)
+- [**Nod**](https://github.com/dbarabashh/nod) - meeting notes that stay on your device
+- [**bursar**](https://github.com/dbarabashh/bursar) - spending limits for AI agents
 
-**[bursar](https://github.com/dbarabashh/bursar)** lets an AI agent pay for things without holding your keys. You set the limits and the allowlist, and approve the rest with a passkey.
-
-I write at [dbarabashh.com](https://dbarabashh.com) and post on [X](https://x.com/dbarabashh). If any of this is useful to you, you can [sponsor](https://github.com/sponsors/dbarabashh) the work.
+[Blog](https://dbarabashh.com) · [X](https://x.com/dbarabashh) · [Sponsor](https://github.com/sponsors/dbarabashh)
