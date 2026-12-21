@@ -7,8 +7,7 @@ Read my [blog](https://dbarabashh.com), find me on [X](https://x.com/dbarabashh)
 Right now I'm working on:
 
 - [**Nod**](https://github.com/dbarabashh/nod) - local-first meeting notes for Mac, end-to-end encrypted, with post-quantum sharing
-- [**bursar**](https://github.com/dbarabashh/bursar) - local wallet for AI agents that checks every x402 and Cashu payment before signing
-- [bursar-intent](https://github.com/dbarabashh/bursar-intent) payment parser, [bursar-vectors](https://github.com/dbarabashh/bursar-vectors) test vectors
+- [**bursar**](https://github.com/dbarabashh/bursar) - local wallet for AI agents, with [bursar-intent](https://github.com/dbarabashh/bursar-intent) parser and [bursar-vectors](https://github.com/dbarabashh/bursar-vectors) tests
 
 ---
 
