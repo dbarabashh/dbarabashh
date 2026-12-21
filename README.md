@@ -1,4 +1,4 @@
-I make different projects here. I'm into finance, crypto and infosec.
+I make different projects here. I'm into finance, crypto, infosec, AI and agentic payments.
 
 Right now:
 
