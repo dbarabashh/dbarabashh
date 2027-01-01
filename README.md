@@ -1,23 +1,9 @@
 ### Hey, I'm Dima
 
-I make different projects here. I'm into finance, crypto, infosec, AI and agentic payments.
+I'm a founding engineer. I've been building software for 13+ years: started as a designer, went deep into frontend, then full-stack. These days I take a product from the first sketch to the first users.
 
-Read my [blog](https://dbarabashh.com), find me on [X](https://x.com/dbarabashh), or send me an email. My PGP is [A622BCE293581ABF](https://dbarabashh.com/pgp_proof.txt).
+In the open I've made [Nod](https://github.com/dbarabashh/nod), a local-first meeting notetaker with end-to-end encryption, and [Bursar](https://github.com/dbarabashh/bursar), a small wallet that lets AI agents pay without seeing the key. I also contribute to [typescript-eslint](https://github.com/typescript-eslint/typescript-eslint/pulls?q=is%3Apr+is%3Amerged+author%3Adbarabashh) and [MDN](https://github.com/mdn/content/pulls?q=is%3Apr+is%3Amerged+author%3Adbarabashh).
 
-Right now I'm working on:
+More about me on [my site](https://dbarabashh.com), or find me on [X](https://x.com/dbarabashh). If my work is useful to you, you can [sponsor](https://github.com/sponsors/dbarabashh) it.
 
-- [**Nod**](https://github.com/dbarabashh/nod) - local-first meeting notes for Mac, end-to-end encrypted, with post-quantum sharing
-- [**bursar**](https://github.com/dbarabashh/bursar) - local wallet for AI agents, with [bursar-intent](https://github.com/dbarabashh/bursar-intent) parser and [bursar-vectors](https://github.com/dbarabashh/bursar-vectors) tests
-
----
-
-### Status table
-
-| Project | Release | CI |
-|---------|---------|----|
-| [nod](https://github.com/dbarabashh/nod) | [![Release](https://img.shields.io/github/v/release/dbarabashh/nod)](https://github.com/dbarabashh/nod/releases) | [![nod](https://github.com/dbarabashh/nod/actions/workflows/ci.yml/badge.svg)](https://github.com/dbarabashh/nod/actions/workflows/ci.yml) |
-| [bursar](https://github.com/dbarabashh/bursar) | | [![bursar](https://github.com/dbarabashh/bursar/actions/workflows/ci.yml/badge.svg)](https://github.com/dbarabashh/bursar/actions/workflows/ci.yml) |
-| [bursar-intent](https://github.com/dbarabashh/bursar-intent) | [![npm](https://img.shields.io/npm/v/@dbarabashh/bursar-intent)](https://www.npmjs.com/package/@dbarabashh/bursar-intent) | [![bursar-intent](https://github.com/dbarabashh/bursar-intent/actions/workflows/ci.yml/badge.svg)](https://github.com/dbarabashh/bursar-intent/actions/workflows/ci.yml) |
-| [bursar-vectors](https://github.com/dbarabashh/bursar-vectors) | [![npm](https://img.shields.io/npm/v/@dbarabashh/bursar-vectors)](https://www.npmjs.com/package/@dbarabashh/bursar-vectors) | [![bursar-vectors](https://github.com/dbarabashh/bursar-vectors/actions/workflows/ci.yml/badge.svg)](https://github.com/dbarabashh/bursar-vectors/actions/workflows/ci.yml) |
-
-If any of this work is useful to you, you can [sponsor](https://github.com/sponsors/dbarabashh) it.
+PGP: [A622BCE293581ABF](https://dbarabashh.com/pgp_proof.txt)
